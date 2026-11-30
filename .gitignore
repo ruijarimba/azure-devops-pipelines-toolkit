@@ -22,3 +22,25 @@ rustc-ice-*.txt
 #  and can be added to the global gitignore or merged into this file.  For a more nuclear
 #  option (not recommended) you can uncomment the following to ignore the entire idea folder.
 #.idea/
+
+# WebAssembly build output (wasm-pack)
+pkg/
+
+# Node.js, for the planned VS Code extension
+node_modules/
+*.vsix
+
+# Operating system and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+
+# Local environment files and secrets
+.env
+.env.*
+!.env.example
+
+# Per-user AI agent settings (shared instructions live in AGENTS.md)
+.claude/settings.local.json
+CLAUDE.local.md
